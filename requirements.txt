@@ -1,0 +1,2 @@
+# 锁定 MCP SDK 1.x（2.x 将 FastMCP 更名为 MCPServer，与当前脚本不兼容）
+mcp>=1.0.0,<2.0.0

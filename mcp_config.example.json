@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "deepseek-fish": {
+      "command": "C:\\mcp-fish\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\mcp-fish\\fish_server.py"
+      ]
+    }
+  }
+}
